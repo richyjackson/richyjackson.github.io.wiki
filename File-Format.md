@@ -3,7 +3,7 @@
 File for loading data. Such as a CSV file which is pipe delimited.
 
 ```sql
-create file format util_db.public.CSV_COMMA_LF_HEADER
+create file format CSV_COMMA_LF_HEADER
     type = 'CSV' 
     field_delimiter = ',' 
     record_delimiter = '\n' -- the n represents a Line Feed character
