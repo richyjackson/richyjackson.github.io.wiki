@@ -10,7 +10,7 @@ create file format util_db.public.CSV_COMMA_LF_HEADER
     skip_header = 1 
 ;
 ```
-## Additional settings are:
+#### Additional settings are:
 
 ```sql
 error_on_column_count_mismatch --can't be used with skip_header
